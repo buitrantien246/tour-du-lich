@@ -696,6 +696,14 @@
       "name": "",
       "phone": "",
       "address": ""
+    },
+    {
+      "name": "Bùi Trần Tiến",
+      "phone": "0903622626",
+      "email": "buitrantien123@gmail.com",
+      "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "customer",
+      "id": 3
     }
   ],
   "order": [
@@ -7336,6 +7344,507 @@
       ],
       "createat": "11/10/2025",
       "id": 75
+    },
+    {
+      "iduser": 2,
+      "name": "",
+      "email": "buitrantien246@gmail.com",
+      "phone": "",
+      "address": "",
+      "order": [
+        {
+          "id": 1,
+          "name": "Tour Nha Trang 4 ngày 3 đêm",
+          "destination": "Nha Trang, Khánh Hòa",
+          "destinationSuggestions": [
+            "Nha Trang",
+            "Đà Nẵng",
+            "Phú Quốc",
+            "Hạ Long"
+          ],
+          "departure": "TP. Hồ Chí Minh",
+          "startDate": "2025-09-15",
+          "endDate": "2025-09-18",
+          "duration": "4 ngày 3 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 4990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/thap-ba-ponagar.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/chua-long-son-nha-trang.jpg"
+          ],
+          "description": "Trải nghiệm kỳ nghỉ tuyệt vời tại Nha Trang với bãi biển xanh, cát trắng và nhiều hoạt động giải trí hấp dẫn.",
+          "highlights": [
+            "Tắm biển và lặn ngắm san hô tại Hòn Mun",
+            "Tham quan VinWonders Nha Trang",
+            "Thưởng thức hải sản tươi ngon"
+          ],
+          "categoryid": 1,
+          "isfeatured": true,
+          "quantity": 9
+        },
+        {
+          "id": 3,
+          "name": "Tour Hà Nội - Hạ Long 3 ngày 2 đêm",
+          "destination": "Vịnh Hạ Long, Quảng Ninh",
+          "destinationSuggestions": [
+            "Hạ Long",
+            "Sapa",
+            "Ninh Bình",
+            "Hà Giang"
+          ],
+          "departure": "Hà Nội",
+          "startDate": "2025-08-20",
+          "endDate": "2025-08-22",
+          "duration": "3 ngày 2 đêm",
+          "durationRange": "1-3 ngày",
+          "price": 3290000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2023/06/lang-chu-tich-ho-chi-minh.png",
+            "https://www.luavietours.com/wp/wp-content/uploads/2023/07/ban-cat-cat-sapa.png"
+          ],
+          "description": "Trải nghiệm du thuyền 5 sao trên vịnh Hạ Long, chiêm ngưỡng những hang động kỳ vĩ và làng chài yên bình.",
+          "highlights": [
+            "Du thuyền 5 sao với buffet hải sản",
+            "Tham quan hang Sửng Sốt",
+            "Chèo kayak khám phá vịnh"
+          ],
+          "categoryid": 1,
+          "isfeatured": true,
+          "quantity": 10
+        }
+      ],
+      "createat": "11/10/2025",
+      "id": 76
+    },
+    {
+      "iduser": 2,
+      "name": "",
+      "email": "buitrantien246@gmail.com",
+      "phone": "",
+      "address": "",
+      "order": [
+        {
+          "id": 1,
+          "name": "Tour Nha Trang 4 ngày 3 đêm",
+          "destination": "Nha Trang, Khánh Hòa",
+          "destinationSuggestions": [
+            "Nha Trang",
+            "Đà Nẵng",
+            "Phú Quốc",
+            "Hạ Long"
+          ],
+          "departure": "TP. Hồ Chí Minh",
+          "startDate": "2025-09-15",
+          "endDate": "2025-09-18",
+          "duration": "4 ngày 3 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 4990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/thap-ba-ponagar.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/chua-long-son-nha-trang.jpg"
+          ],
+          "description": "Trải nghiệm kỳ nghỉ tuyệt vời tại Nha Trang với bãi biển xanh, cát trắng và nhiều hoạt động giải trí hấp dẫn.",
+          "highlights": [
+            "Tắm biển và lặn ngắm san hô tại Hòn Mun",
+            "Tham quan VinWonders Nha Trang",
+            "Thưởng thức hải sản tươi ngon"
+          ],
+          "categoryid": 1,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "TP.HCM - Nha Trang: Khởi hành, nhận phòng khách sạn, tự do tắm biển Nha Trang.",
+            "day2": "Khám phá 4 đảo: Lặn ngắm san hô tại Hòn Mun, bãi Tranh, tiệc nổi trên biển.",
+            "day3": "VinWonders Nha Trang: Trọn ngày vui chơi tại khu giải trí VinWonders (đã bao gồm vé).",
+            "day4": "Nha Trang - TP.HCM: Tham quan Tháp Bà Ponagar, chợ Đầm, sau đó ra sân bay về TP.HCM."
+          },
+          "priceDetails": {
+            "included": [
+              "Xe vận chuyển đời mới, máy lạnh.",
+              "Khách sạn tiêu chuẩn 3 sao (3 đêm).",
+              "Các bữa ăn theo chương trình (3 bữa sáng, 3 bữa trưa, 3 bữa tối).",
+              "Vé tham quan các điểm theo chương trình (trừ VinWonders).",
+              "Bảo hiểm du lịch."
+            ],
+            "excluded": [
+              "Vé máy bay/tàu hỏa khứ hồi TP.HCM - Nha Trang.",
+              "Vé VinWonders Nha Trang (khoảng 950.000 VNĐ).",
+              "Chi phí cá nhân, đồ uống, tips."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 50% ngay khi đăng ký, thanh toán phần còn lại 7 ngày trước ngày khởi hành.",
+            "cancellation": "Hủy tour trước 15 ngày: hoàn 80% tiền tour; Hủy tour trước 7 ngày: hoàn 50% tiền tour; Hủy tour sau 7 ngày hoặc vắng mặt: không hoàn tiền.",
+            "notes": "Giá tour không áp dụng vào các dịp Lễ, Tết. Vui lòng mang theo CMND/CCCD/Hộ chiếu."
+          },
+          "quantity": 2
+        },
+        {
+          "id": 5,
+          "name": "Tour Singapore - Malaysia 6 ngày 5 đêm",
+          "destination": "Singapore, Malaysia",
+          "destinationSuggestions": [
+            "Singapore",
+            "Malaysia",
+            "Thái Lan",
+            "Hàn Quốc"
+          ],
+          "departure": "Hà Nội",
+          "startDate": "2025-10-10",
+          "endDate": "2025-10-15",
+          "duration": "6 ngày 5 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 15990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/1-singapore-gay-an-tuong-voi-moi-truong-xanh-sach-dep.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/2-su-tich-ten-goi-day-ki-bi-tai-singapore.jpg"
+          ],
+          "description": "Khám phá văn hóa đa dạng, các công trình kiến trúc hiện đại và mua sắm tại thiên đường shopping Đông Nam Á.",
+          "highlights": [
+            "Tham quan Marina Bay Sands và Gardens by the Bay",
+            "Trải nghiệm Sentosa Island",
+            "Thưởng thức ẩm thực đường phố Penang"
+          ],
+          "categoryid": 2,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "Hà Nội - Singapore: Khởi hành, tham quan Công viên Merlion, Nhà hát Esplanade.",
+            "day2": "Singapore: Gardens by the Bay, mua sắm tại khu phố Tàu (Chinatown), Sentosa Island.",
+            "day3": "Singapore - Malacca (Malaysia): Di chuyển bằng xe qua cửa khẩu, tham quan thành phố cổ Malacca (Quảng trường Hà Lan, Pháo đài cổ).",
+            "day4": "Malacca - Kuala Lumpur: Tham quan động Batu Caves, Tháp đôi Petronas (chụp ảnh bên ngoài), mua sắm.",
+            "day5": "Kuala Lumpur: Tham quan Cung điện Hoàng gia, Đài tưởng niệm Quốc gia. Tự do mua sắm.",
+            "day6": "Kuala Lumpur - Hà Nội: Mua sắm tại Putrajaya (thành phố thông minh). Ra sân bay về Hà Nội."
+          },
+          "priceDetails": {
+            "included": [
+              "Vé máy bay khứ hồi (Hà Nội - Singapore/Kuala Lumpur - Hà Nội).",
+              "Khách sạn tiêu chuẩn 3-4 sao (5 đêm).",
+              "Các bữa ăn theo chương trình (5 bữa sáng, 6 bữa chính).",
+              "Xe vận chuyển tại nước ngoài.",
+              "Vé tham quan các điểm theo chương trình.",
+              "Bảo hiểm du lịch quốc tế."
+            ],
+            "excluded": [
+              "Hộ chiếu, visa (nếu có).",
+              "Tiền tips cho HDV và tài xế (khoảng 5 USD/khách/ngày).",
+              "Chi phí cá nhân."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 5.000.000 VNĐ/khách. Hoàn tất thanh toán 21 ngày trước khởi hành.",
+            "cancellation": "Hủy tour sau khi đặt cọc: Phí 100% tiền cọc. Hủy tour 14-20 ngày: Phí 50% giá tour. Hủy tour dưới 14 ngày: Phí 100% giá tour.",
+            "notes": "Yêu cầu hộ chiếu còn hạn ít nhất 6 tháng. Khách nên đổi tiền ngoại tệ trước chuyến đi."
+          },
+          "quantity": 1
+        }
+      ],
+      "createat": "11/10/2025",
+      "id": 77
+    },
+    {
+      "iduser": 2,
+      "name": "",
+      "email": "buitrantien246@gmail.com",
+      "phone": "",
+      "address": "",
+      "order": [
+        {
+          "id": 1,
+          "name": "Tour Nha Trang 4 ngày 3 đêm",
+          "destination": "Nha Trang, Khánh Hòa",
+          "destinationSuggestions": [
+            "Nha Trang",
+            "Đà Nẵng",
+            "Phú Quốc",
+            "Hạ Long"
+          ],
+          "departure": "TP. Hồ Chí Minh",
+          "startDate": "2025-09-15",
+          "endDate": "2025-09-18",
+          "duration": "4 ngày 3 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 4990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/thap-ba-ponagar.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/chua-long-son-nha-trang.jpg"
+          ],
+          "description": "Trải nghiệm kỳ nghỉ tuyệt vời tại Nha Trang với bãi biển xanh, cát trắng và nhiều hoạt động giải trí hấp dẫn.",
+          "highlights": [
+            "Tắm biển và lặn ngắm san hô tại Hòn Mun",
+            "Tham quan VinWonders Nha Trang",
+            "Thưởng thức hải sản tươi ngon"
+          ],
+          "categoryid": 1,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "TP.HCM - Nha Trang: Khởi hành, nhận phòng khách sạn, tự do tắm biển Nha Trang.",
+            "day2": "Khám phá 4 đảo: Lặn ngắm san hô tại Hòn Mun, bãi Tranh, tiệc nổi trên biển.",
+            "day3": "VinWonders Nha Trang: Trọn ngày vui chơi tại khu giải trí VinWonders (đã bao gồm vé).",
+            "day4": "Nha Trang - TP.HCM: Tham quan Tháp Bà Ponagar, chợ Đầm, sau đó ra sân bay về TP.HCM."
+          },
+          "priceDetails": {
+            "included": [
+              "Xe vận chuyển đời mới, máy lạnh.",
+              "Khách sạn tiêu chuẩn 3 sao (3 đêm).",
+              "Các bữa ăn theo chương trình (3 bữa sáng, 3 bữa trưa, 3 bữa tối).",
+              "Vé tham quan các điểm theo chương trình (trừ VinWonders).",
+              "Bảo hiểm du lịch."
+            ],
+            "excluded": [
+              "Vé máy bay/tàu hỏa khứ hồi TP.HCM - Nha Trang.",
+              "Vé VinWonders Nha Trang (khoảng 950.000 VNĐ).",
+              "Chi phí cá nhân, đồ uống, tips."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 50% ngay khi đăng ký, thanh toán phần còn lại 7 ngày trước ngày khởi hành.",
+            "cancellation": "Hủy tour trước 15 ngày: hoàn 80% tiền tour; Hủy tour trước 7 ngày: hoàn 50% tiền tour; Hủy tour sau 7 ngày hoặc vắng mặt: không hoàn tiền.",
+            "notes": "Giá tour không áp dụng vào các dịp Lễ, Tết. Vui lòng mang theo CMND/CCCD/Hộ chiếu."
+          },
+          "quantity": 2
+        },
+        {
+          "id": 5,
+          "name": "Tour Singapore - Malaysia 6 ngày 5 đêm",
+          "destination": "Singapore, Malaysia",
+          "destinationSuggestions": [
+            "Singapore",
+            "Malaysia",
+            "Thái Lan",
+            "Hàn Quốc"
+          ],
+          "departure": "Hà Nội",
+          "startDate": "2025-10-10",
+          "endDate": "2025-10-15",
+          "duration": "6 ngày 5 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 15990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/1-singapore-gay-an-tuong-voi-moi-truong-xanh-sach-dep.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/2-su-tich-ten-goi-day-ki-bi-tai-singapore.jpg"
+          ],
+          "description": "Khám phá văn hóa đa dạng, các công trình kiến trúc hiện đại và mua sắm tại thiên đường shopping Đông Nam Á.",
+          "highlights": [
+            "Tham quan Marina Bay Sands và Gardens by the Bay",
+            "Trải nghiệm Sentosa Island",
+            "Thưởng thức ẩm thực đường phố Penang"
+          ],
+          "categoryid": 2,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "Hà Nội - Singapore: Khởi hành, tham quan Công viên Merlion, Nhà hát Esplanade.",
+            "day2": "Singapore: Gardens by the Bay, mua sắm tại khu phố Tàu (Chinatown), Sentosa Island.",
+            "day3": "Singapore - Malacca (Malaysia): Di chuyển bằng xe qua cửa khẩu, tham quan thành phố cổ Malacca (Quảng trường Hà Lan, Pháo đài cổ).",
+            "day4": "Malacca - Kuala Lumpur: Tham quan động Batu Caves, Tháp đôi Petronas (chụp ảnh bên ngoài), mua sắm.",
+            "day5": "Kuala Lumpur: Tham quan Cung điện Hoàng gia, Đài tưởng niệm Quốc gia. Tự do mua sắm.",
+            "day6": "Kuala Lumpur - Hà Nội: Mua sắm tại Putrajaya (thành phố thông minh). Ra sân bay về Hà Nội."
+          },
+          "priceDetails": {
+            "included": [
+              "Vé máy bay khứ hồi (Hà Nội - Singapore/Kuala Lumpur - Hà Nội).",
+              "Khách sạn tiêu chuẩn 3-4 sao (5 đêm).",
+              "Các bữa ăn theo chương trình (5 bữa sáng, 6 bữa chính).",
+              "Xe vận chuyển tại nước ngoài.",
+              "Vé tham quan các điểm theo chương trình.",
+              "Bảo hiểm du lịch quốc tế."
+            ],
+            "excluded": [
+              "Hộ chiếu, visa (nếu có).",
+              "Tiền tips cho HDV và tài xế (khoảng 5 USD/khách/ngày).",
+              "Chi phí cá nhân."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 5.000.000 VNĐ/khách. Hoàn tất thanh toán 21 ngày trước khởi hành.",
+            "cancellation": "Hủy tour sau khi đặt cọc: Phí 100% tiền cọc. Hủy tour 14-20 ngày: Phí 50% giá tour. Hủy tour dưới 14 ngày: Phí 100% giá tour.",
+            "notes": "Yêu cầu hộ chiếu còn hạn ít nhất 6 tháng. Khách nên đổi tiền ngoại tệ trước chuyến đi."
+          },
+          "quantity": 1
+        }
+      ],
+      "createat": "11/10/2025",
+      "id": 78
+    },
+    {
+      "iduser": 2,
+      "name": "",
+      "email": "buitrantien246@gmail.com",
+      "phone": "",
+      "address": "",
+      "order": [
+        {
+          "id": 1,
+          "name": "Tour Nha Trang 4 ngày 3 đêm",
+          "destination": "Nha Trang, Khánh Hòa",
+          "destinationSuggestions": [
+            "Nha Trang",
+            "Đà Nẵng",
+            "Phú Quốc",
+            "Hạ Long"
+          ],
+          "departure": "TP. Hồ Chí Minh",
+          "startDate": "2025-09-15",
+          "endDate": "2025-09-18",
+          "duration": "4 ngày 3 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 4990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/thap-ba-ponagar.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/04/chua-long-son-nha-trang.jpg"
+          ],
+          "description": "Trải nghiệm kỳ nghỉ tuyệt vời tại Nha Trang với bãi biển xanh, cát trắng và nhiều hoạt động giải trí hấp dẫn.",
+          "highlights": [
+            "Tắm biển và lặn ngắm san hô tại Hòn Mun",
+            "Tham quan VinWonders Nha Trang",
+            "Thưởng thức hải sản tươi ngon"
+          ],
+          "categoryid": 1,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "TP.HCM - Nha Trang: Khởi hành, nhận phòng khách sạn, tự do tắm biển Nha Trang.",
+            "day2": "Khám phá 4 đảo: Lặn ngắm san hô tại Hòn Mun, bãi Tranh, tiệc nổi trên biển.",
+            "day3": "VinWonders Nha Trang: Trọn ngày vui chơi tại khu giải trí VinWonders (đã bao gồm vé).",
+            "day4": "Nha Trang - TP.HCM: Tham quan Tháp Bà Ponagar, chợ Đầm, sau đó ra sân bay về TP.HCM."
+          },
+          "priceDetails": {
+            "included": [
+              "Xe vận chuyển đời mới, máy lạnh.",
+              "Khách sạn tiêu chuẩn 3 sao (3 đêm).",
+              "Các bữa ăn theo chương trình (3 bữa sáng, 3 bữa trưa, 3 bữa tối).",
+              "Vé tham quan các điểm theo chương trình (trừ VinWonders).",
+              "Bảo hiểm du lịch."
+            ],
+            "excluded": [
+              "Vé máy bay/tàu hỏa khứ hồi TP.HCM - Nha Trang.",
+              "Vé VinWonders Nha Trang (khoảng 950.000 VNĐ).",
+              "Chi phí cá nhân, đồ uống, tips."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 50% ngay khi đăng ký, thanh toán phần còn lại 7 ngày trước ngày khởi hành.",
+            "cancellation": "Hủy tour trước 15 ngày: hoàn 80% tiền tour; Hủy tour trước 7 ngày: hoàn 50% tiền tour; Hủy tour sau 7 ngày hoặc vắng mặt: không hoàn tiền.",
+            "notes": "Giá tour không áp dụng vào các dịp Lễ, Tết. Vui lòng mang theo CMND/CCCD/Hộ chiếu."
+          },
+          "quantity": 2
+        },
+        {
+          "id": 5,
+          "name": "Tour Singapore - Malaysia 6 ngày 5 đêm",
+          "destination": "Singapore, Malaysia",
+          "destinationSuggestions": [
+            "Singapore",
+            "Malaysia",
+            "Thái Lan",
+            "Hàn Quốc"
+          ],
+          "departure": "Hà Nội",
+          "startDate": "2025-10-10",
+          "endDate": "2025-10-15",
+          "duration": "6 ngày 5 đêm",
+          "durationRange": "4-7 ngày",
+          "price": 15990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/1-singapore-gay-an-tuong-voi-moi-truong-xanh-sach-dep.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2025/01/2-su-tich-ten-goi-day-ki-bi-tai-singapore.jpg"
+          ],
+          "description": "Khám phá văn hóa đa dạng, các công trình kiến trúc hiện đại và mua sắm tại thiên đường shopping Đông Nam Á.",
+          "highlights": [
+            "Tham quan Marina Bay Sands và Gardens by the Bay",
+            "Trải nghiệm Sentosa Island",
+            "Thưởng thức ẩm thực đường phố Penang"
+          ],
+          "categoryid": 2,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "Hà Nội - Singapore: Khởi hành, tham quan Công viên Merlion, Nhà hát Esplanade.",
+            "day2": "Singapore: Gardens by the Bay, mua sắm tại khu phố Tàu (Chinatown), Sentosa Island.",
+            "day3": "Singapore - Malacca (Malaysia): Di chuyển bằng xe qua cửa khẩu, tham quan thành phố cổ Malacca (Quảng trường Hà Lan, Pháo đài cổ).",
+            "day4": "Malacca - Kuala Lumpur: Tham quan động Batu Caves, Tháp đôi Petronas (chụp ảnh bên ngoài), mua sắm.",
+            "day5": "Kuala Lumpur: Tham quan Cung điện Hoàng gia, Đài tưởng niệm Quốc gia. Tự do mua sắm.",
+            "day6": "Kuala Lumpur - Hà Nội: Mua sắm tại Putrajaya (thành phố thông minh). Ra sân bay về Hà Nội."
+          },
+          "priceDetails": {
+            "included": [
+              "Vé máy bay khứ hồi (Hà Nội - Singapore/Kuala Lumpur - Hà Nội).",
+              "Khách sạn tiêu chuẩn 3-4 sao (5 đêm).",
+              "Các bữa ăn theo chương trình (5 bữa sáng, 6 bữa chính).",
+              "Xe vận chuyển tại nước ngoài.",
+              "Vé tham quan các điểm theo chương trình.",
+              "Bảo hiểm du lịch quốc tế."
+            ],
+            "excluded": [
+              "Hộ chiếu, visa (nếu có).",
+              "Tiền tips cho HDV và tài xế (khoảng 5 USD/khách/ngày).",
+              "Chi phí cá nhân."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 5.000.000 VNĐ/khách. Hoàn tất thanh toán 21 ngày trước khởi hành.",
+            "cancellation": "Hủy tour sau khi đặt cọc: Phí 100% tiền cọc. Hủy tour 14-20 ngày: Phí 50% giá tour. Hủy tour dưới 14 ngày: Phí 100% giá tour.",
+            "notes": "Yêu cầu hộ chiếu còn hạn ít nhất 6 tháng. Khách nên đổi tiền ngoại tệ trước chuyến đi."
+          },
+          "quantity": 1
+        },
+        {
+          "id": 7,
+          "name": "Tour Nhật Bản 7 ngày 6 đêm",
+          "destination": "Tokyo, Kyoto, Osaka",
+          "destinationSuggestions": [
+            "Nhật Bản",
+            "Hàn Quốc",
+            "Trung Quốc",
+            "Đài Loan"
+          ],
+          "departure": "Hà Nội",
+          "startDate": "2025-12-01",
+          "endDate": "2025-12-07",
+          "duration": "7 ngày 6 đêm",
+          "durationRange": "8-14 ngày",
+          "price": 35990000,
+          "images": [
+            "https://www.luavietours.com/wp/wp-content/uploads/2024/06/1-nhung-dieu-thu-vi-ve-nhat-ban-chinh-la-quoc-gia-nay-khong-co-thu-do.jpg",
+            "https://www.luavietours.com/wp/wp-content/uploads/2024/06/3-tap-tuc-coi-giay-truoc-khi-vao-nha-rat-pho-bien-tai-nhat-ban.jpg"
+          ],
+          "description": "Khám phá mùa lá đỏ Nhật Bản với những ngôi chùa cổ kính và cảnh quan tuyệt đẹp.",
+          "highlights": [
+            "Núi Phú Sĩ",
+            "Chùa Kiyomizu-dera",
+            "Phố cổ Gion"
+          ],
+          "categoryid": 2,
+          "isfeatured": true,
+          "schedule": {
+            "day1": "Hà Nội - Tokyo: Khởi hành, nghỉ đêm trên máy bay.",
+            "day2": "Tokyo: Tham quan Đền thờ Asakusa Kannon, chụp ảnh Tháp Tokyo Skytree, mua sắm tại Ginza.",
+            "day3": "Núi Phú Sĩ - Kawaguchiko: Khám phá Núi Phú Sĩ (Tầng 5 - tùy điều kiện thời tiết), Làng cổ Oshino Hakkai.",
+            "day4": "Tokyo - Kyoto (Tàu Shinkansen): Trải nghiệm tàu cao tốc Shinkansen, đến Kyoto, tham quan Chùa Vàng Kinkaku-ji.",
+            "day5": "Kyoto - Osaka: Tham quan Chùa Kiyomizu-dera, Rừng tre Arashiyama. Chiều di chuyển đến Osaka.",
+            "day6": "Osaka: Tham quan Lâu đài Osaka (bên ngoài), khu Dotonbori. Tự do mua sắm.",
+            "day7": "Osaka - Hà Nội: Ra sân bay quốc tế Kansai về Hà Nội."
+          },
+          "priceDetails": {
+            "included": [
+              "Vé máy bay khứ hồi (Hà Nội - Tokyo/Osaka - Hà Nội).",
+              "Khách sạn tiêu chuẩn 4 sao (5 đêm).",
+              "Vé tàu Shinkansen 1 chặng.",
+              "Các bữa ăn theo chương trình (6 bữa sáng, 7 bữa chính).",
+              "Visa nhập cảnh Nhật Bản.",
+              "Bảo hiểm du lịch quốc tế (mức 1 tỷ VNĐ).",
+              "Tiền tips cho HDV và tài xế."
+            ],
+            "excluded": [
+              "Chi phí cá nhân, đồ uống, mua sắm."
+            ]
+          },
+          "policy": {
+            "booking": "Đặt cọc 10.000.000 VNĐ/khách và nộp hồ sơ xin Visa. Hoàn tất thanh toán 30 ngày trước khởi hành.",
+            "cancellation": "Trượt Visa: Phí 3.000.000 VNĐ/khách. Hủy tour sau khi có Visa: Phí 100% tiền cọc và phí Visa. Hủy tour dưới 21 ngày: Phí 100% giá tour.",
+            "notes": "Hồ sơ Visa phải được nộp sớm. Mùa lá đỏ đẹp nhất thường vào cuối tháng 11 - đầu tháng 12."
+          },
+          "quantity": 1
+        }
+      ],
+      "createat": "11/10/2025",
+      "id": 79
     }
   ]
 }
