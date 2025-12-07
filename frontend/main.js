@@ -56,13 +56,13 @@ function renderSanPham(products, theDiv) {
 }
 
 // Gọi hàm async để fetch và xử lý sản phẩm
-layData("http://localhost:3000/products?isfeatured=true").then((products) =>
+layData("https://my-json-server.typicode.com/buitrantien246/backend-1/products?isfeatured=true").then((products) =>
   renderSanPham(products, "tour-noi-bat")
 );
-layData("http://localhost:3000/products?categoryid=1&_limit=3").then((products) =>
+layData("https://my-json-server.typicode.com/buitrantien246/backend-1/products?categoryid=1&_limit=3").then((products) =>
   renderSanPham(products, "tour-trong-nuoc")
 );
-layData("http://localhost:3000/products?categoryid=2&_limit=3").then((products) =>
+layData("https://my-json-server.typicode.com/buitrantien246/backend-1/products?categoryid=2&_limit=3").then((products) =>
   renderSanPham(products, "tour-ngoai-nuoc")
 );
 
